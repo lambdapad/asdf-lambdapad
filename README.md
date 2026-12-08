@@ -1,6 +1,6 @@
-# [asdf-lambdapad](https://github.com/lambdapad/asdf-lambdapad)
+# asdf-lambdapad
 
-[![Build](https://github.com/lambdapad/asdf-lambdapad/actions/workflows/checks.yml/badge.svg)](https://github.com/lambdapad/asdf-lambdapad/actions/workflows/checks.yml)
+[![GHA](https://github.com/lambdapad/asdf-lambdapad/actions/workflows/checks.yml/badge.svg)](https://github.com/lambdapad/asdf-lambdapad/actions/workflows/checks.yml)
 
 [asdf](https://asdf-vm.com) plugin for [Lambdapad](https://lambdapad.com).
 
