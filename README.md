@@ -1,7 +1,6 @@
-# [asdf-lambdapad](https://github.com/joeljuca/asdf-lambdapad)
+# [asdf-lambdapad](https://github.com/lambdapad/asdf-lambdapad)
 
-[![Build](https://github.com/joeljuca/asdf-lambdapad/actions/workflows/checks.yml/badge.svg)](https://github.com/joeljuca/asdf-lambdapad/actions/workflows/checks.yml)
-[![Author](https://img.shields.io/badge/joeljuca.com-white?logo=google-chrome)](https://joeljuca.com)
+[![Build](https://github.com/lambdapad/asdf-lambdapad/actions/workflows/checks.yml/badge.svg)](https://github.com/lambdapad/asdf-lambdapad/actions/workflows/checks.yml)
 
 [asdf](https://asdf-vm.com) plugin for [Lambdapad](https://lambdapad.com).
 
@@ -26,7 +25,7 @@ Plugin:
 ```shell
 asdf plugin add lambdapad
 # or
-asdf plugin add lambdapad https://github.com/joeljuca/asdf-lambdapad.git
+asdf plugin add lambdapad https://github.com/lambdapad/asdf-lambdapad.git
 ```
 
 Lambdapad:
@@ -51,8 +50,8 @@ Check [asdf-vm.com](https://asdf-vm.com/) for more instructions on how to instal
 
 Contributions of any kind welcome! See the [contributing guide](CONTRIBUTING.md).
 
-[Thanks goes to these contributors](https://github.com/joeljuca/asdf-lambdapad/graphs/contributors)!
+[Thanks goes to these contributors](https://github.com/lambdapad/asdf-lambdapad/graphs/contributors)!
 
 # License
 
-See [LICENSE](LICENSE) © [Joel Jucá](https://github.com/joeljuca/)
+[LICENSE](LICENSE) © [Joel Jucá](https://joeljuca.com)
