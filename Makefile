@@ -4,6 +4,15 @@
 SHELL := $(shell which zsh 2>/dev/null || which bash 2>/dev/null)
 .SHELLFLAGS := -c
 
+.PHONY: fmt
+fmt:
+	shfmt --language-dialect bash --write ./**/*
+
+.PHONY: lint
+lint:
+	shellcheck --shell=bash --external-sources bin/* lib/*
+	shfmt --language-dialect bash --diff ./**/*
+
 git_current_branch ?= $$(git branch | grep '^*' | cut '-d*' -f2)
 
 # Add Git remotes
